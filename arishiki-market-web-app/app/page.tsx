@@ -2,6 +2,7 @@
 
 import SliderSection from "@/components/SliderSection";
 import Synopsis from "@/components/Synopsis";
+import CharacterInfo from "@/components/CharacterInfo";
 import GameInfo from "@/components/GameInfo";
 import CircleInfo from "@/components/CircleInfo";
 import { motion } from "framer-motion";
@@ -72,6 +73,9 @@ export default function Home() {
 
       {/* セクション3 ゲームの紹介文 */}
       <Synopsis />
+
+      {/* (詳細) キャラクター紹介 */}
+      <CharacterInfo />
 
       {/* (詳細) ゲーム情報・配信情報 */}
       <GameInfo />
